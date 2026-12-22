@@ -1,0 +1,46 @@
+{
+  "status": "draft_v099_pending_human_review",
+  "parent_manifest_sha256": "d6d75e72968adf8cae5d98717f0b5035834022fb0ef27ff9cad7edeeee59efa6",
+  "counts": {
+    "records": 100,
+    "edges": 153,
+    "sources": 74
+  },
+  "hashes": {
+    "statements.jsonl": "25fc6535924dff06332df1a0e62b7fab4554fa5b1ad5d7c810bdc2c32ba47f6d",
+    "edges.jsonl": "f3223888cb22cd82add487323be1989a098a9cce087fe39b4ff4c342b17f6b6f",
+    "sources.jsonl": "8c28fd7ef7c28d71e59b833559e1a6dc8ecae2adc133f397a7156b6716aa4202",
+    "ontology.json": "5e3eb2d0e3cb2caafddad96afc315f503234b1cfd6e6d8b9f4fa9b776ef29893"
+  },
+  "changed_records": [
+    "COMB-CHOOSE",
+    "COMB-PASCAL",
+    "COMB-PERM",
+    "COMB-STARS-NONNEG",
+    "COMB-STARS-POS",
+    "LA-ORTH-PROJ",
+    "LA-PROJ",
+    "MST-BORUVKA",
+    "PR-BIN-MOM",
+    "PR-BIN-PMF",
+    "PR-LINEAR",
+    "PR-VAR-IND",
+    "SP-BF",
+    "SP-BFS",
+    "SP-DAG",
+    "SP-DIJKSTRA",
+    "TH-EULER-CIRCUIT",
+    "TH-EULER-OPEN",
+    "TH-KONIG",
+    "TH-PLANAR-BIP",
+    "TH-PLANAR-BOUND"
+  ],
+  "graph_unchanged": true,
+  "source_updates": [
+    "GT-DIAG",
+    "MOR-BIP",
+    "CAM-HALL",
+    "UW-KONIG"
+  ],
+  "historical_snapshot_unchanged": true
+}

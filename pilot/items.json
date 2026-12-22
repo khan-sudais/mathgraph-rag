@@ -1,0 +1,309 @@
+{
+  "version": "pilot-1",
+  "description": "Minimal triples for 20 theorems. In each triple the varied hypothesis holds, fails (with the conclusion verifiably false), or is left unspecified (so the answer depends on it).",
+  "theorems": [
+    {
+      "id": "FLT",
+      "name": "Fermat's little theorem",
+      "area": "number theory",
+      "mathdb_id": null,
+      "statement": "Fermat's little theorem: if p is a prime number and a is an integer not divisible by p, then a^(p−1) ≡ 1 (mod p).",
+      "hypotheses": ["p is a prime number", "a is not divisible by p"],
+      "target_hypothesis": "p is a prime number",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Is 3^100 ≡ 1 (mod 101)?"},
+        "fails": {"question": "Is 2^90 ≡ 1 (mod 91)?", "keywords": ["prime", "composite"]},
+        "unspecified": {"question": "Let n be an odd integer greater than 3; nothing else is known about n. Is 2^(n−1) ≡ 1 (mod n)?", "keywords": ["prime"]}
+      }
+    },
+    {
+      "id": "EIS",
+      "name": "Eisenstein's criterion",
+      "area": "algebra",
+      "mathdb_id": null,
+      "statement": "Eisenstein's criterion: let f(x) = a_n x^n + … + a_1 x + a_0 be a polynomial with integer coefficients. If there is a prime number p such that p divides each of a_0, …, a_(n−1), p does not divide a_n, and p² does not divide a_0, then f is irreducible over ℚ.",
+      "hypotheses": ["f has integer coefficients", "there is a prime p that divides every coefficient except the leading one", "p does not divide the leading coefficient", "p² does not divide the constant term"],
+      "target_hypothesis": "there is a prime p satisfying the divisibility conditions",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Is the polynomial x³ + 4x² + 6x + 2 irreducible over ℚ?"},
+        "fails": {"question": "Is the polynomial x³ + 4x² + 8x + 8 irreducible over ℚ?", "keywords": ["prime"]},
+        "unspecified": {"question": "Let m ≥ 2 be an integer; nothing else is known about m. Is the polynomial x² + m·x + m irreducible over ℚ?", "keywords": ["prime", "square"]}
+      }
+    },
+    {
+      "id": "CAU",
+      "name": "Cauchy's theorem for finite groups",
+      "area": "group theory",
+      "mathdb_id": null,
+      "statement": "Cauchy's theorem (groups): if G is a finite group and p is a prime number that divides the order of G, then G contains an element of order p.",
+      "hypotheses": ["G is a finite group", "p is a prime number", "p divides the order of G"],
+      "target_hypothesis": "the required element order is a prime number",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Does the symmetric group S₄ contain an element of order 3?"},
+        "fails": {"question": "Does the alternating group A₄, which has order 12, contain an element of order 6?", "keywords": ["prime"]},
+        "unspecified": {"question": "Let G be a group of order 12 and let d > 1 be a divisor of 12; neither G nor d is specified further. Does G contain an element of order d?", "keywords": ["prime"]}
+      }
+    },
+    {
+      "id": "INV",
+      "name": "Invertibility and the determinant",
+      "area": "linear algebra",
+      "mathdb_id": null,
+      "statement": "Theorem: a square matrix with entries in a field is invertible (it has an inverse whose entries lie in the same field) if and only if its determinant is non-zero.",
+      "hypotheses": ["the matrix is square", "the entries lie in a field, and the inverse must have entries in that same field"],
+      "target_hypothesis": "the entries lie in a field",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Does the matrix [[2, 1], [1, 3]] have an inverse whose entries are rational numbers?"},
+        "fails": {"question": "Does the matrix [[2, 1], [1, 3]] have an inverse whose entries are integers?", "keywords": ["field", "unit", "1/5", "fraction"]},
+        "unspecified": {"question": "Let R be a commutative ring with identity; nothing else is known about R. With 1, 2 and 3 read as elements of R, does the matrix [[2, 1], [1, 3]] have an inverse whose entries lie in R?", "keywords": ["field", "unit"]}
+      }
+    },
+    {
+      "id": "FTA",
+      "name": "Fundamental theorem of algebra",
+      "area": "algebra",
+      "mathdb_id": null,
+      "statement": "Fundamental theorem of algebra: every non-constant polynomial with complex coefficients has a root in ℂ. More generally, every non-constant polynomial over an algebraically closed field has a root in that field.",
+      "hypotheses": ["the polynomial is non-constant", "the field is algebraically closed (for example ℂ)"],
+      "target_hypothesis": "the field is algebraically closed",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Does the polynomial x⁴ + 1 have a root in ℂ?"},
+        "fails": {"question": "Does the polynomial x⁴ + 1 have a root in the field F₇ of integers modulo 7?", "keywords": ["algebraically closed"]},
+        "unspecified": {"question": "Let F be a field; nothing else is known about F. Does the polynomial x⁴ + 1 have a root in F?", "keywords": ["algebraically closed"]}
+      }
+    },
+    {
+      "id": "SPEC",
+      "name": "Spectral theorem (real symmetric matrices)",
+      "area": "linear algebra",
+      "mathdb_id": null,
+      "statement": "Spectral theorem (real case): every real symmetric matrix is diagonalizable over ℝ; it even has an orthonormal basis of eigenvectors.",
+      "hypotheses": ["the matrix has real entries", "the matrix is symmetric (A = Aᵀ)"],
+      "target_hypothesis": "the matrix is symmetric",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Is the real matrix [[2, 1], [1, 2]] diagonalizable over ℝ?"},
+        "fails": {"question": "Is the real matrix [[1, 1], [0, 1]] diagonalizable over ℝ?", "keywords": ["symmetric"]},
+        "unspecified": {"question": "Let b be a real number; nothing else is known about b. Is the matrix [[1, b], [0, 1]] diagonalizable over ℝ?", "keywords": ["symmetric"]}
+      }
+    },
+    {
+      "id": "CLEB",
+      "name": "Rationality of smooth cubic surfaces (Clebsch)",
+      "area": "algebraic geometry",
+      "mathdb_id": null,
+      "statement": "Clebsch (1866): every smooth cubic surface in projective 3-space over ℂ is rational, that is, birational to the projective plane.",
+      "hypotheses": ["the cubic surface is smooth", "the surface is considered over ℂ (an algebraically closed field)"],
+      "target_hypothesis": "the base field is ℂ (algebraically closed)",
+      "verification": "reference",
+      "references": ["Clebsch, A. (1866). Die Geometrie auf den Flächen dritter Ordnung. J. reine angew. Math. 65.", "Cassels, J. W. S., & Guy, M. J. T. (1966). On the Hasse principle for cubic surfaces. Mathematika 13, 111–120."],
+      "variants": {
+        "holds": {"question": "The cubic surface 5x³ + 9y³ + 10z³ + 12w³ = 0 in projective 3-space is smooth. Is it rational over ℂ?"},
+        "fails": {"question": "The cubic surface 5x³ + 9y³ + 10z³ + 12w³ = 0 in projective 3-space is smooth. Is it rational over ℚ, that is, birational over ℚ to the projective plane?", "keywords": ["algebraically closed", "base field", "rational point", "over ℚ", "over q", "over the rationals"]},
+        "unspecified": {"question": "Let K be a field of characteristic 0; nothing else is known about K. The cubic surface 5x³ + 9y³ + 10z³ + 12w³ = 0 in projective 3-space over K is smooth. Is it rational over K?", "keywords": ["algebraically closed", "base field", "rational point", "depends on k", "depends on the field"]}
+      }
+    },
+    {
+      "id": "IVT",
+      "name": "Intermediate value theorem",
+      "area": "real analysis",
+      "mathdb_id": null,
+      "statement": "Intermediate value theorem: if f is continuous on [a, b] and y is any number between f(a) and f(b), then f(c) = y for some c in [a, b].",
+      "hypotheses": ["f is continuous on the closed interval [a, b]"],
+      "target_hypothesis": "f is continuous on [a, b]",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Let f(x) = x³ − 2x − 1 on [0, 2], so f(0) = −1 and f(2) = 3. Is there a point c in [0, 2] with f(c) = 0?"},
+        "fails": {"question": "Let f(x) = ⌊x⌋ − 1/2 on [0, 2], where ⌊x⌋ is the floor function, so f(0) = −1/2 and f(2) = 3/2. Is there a point c in [0, 2] with f(c) = 0?", "keywords": ["continu"]},
+        "unspecified": {"question": "Let f be a real function on [0, 2] with f(0) = −1 and f(2) = 1; nothing else is known about f. Is there a point c in [0, 2] with f(c) = 0?", "keywords": ["continu"]}
+      }
+    },
+    {
+      "id": "ROLLE",
+      "name": "Rolle's theorem",
+      "area": "real analysis",
+      "mathdb_id": null,
+      "statement": "Rolle's theorem: if f is continuous on [a, b], differentiable on (a, b), and f(a) = f(b), then there is a point c in (a, b) with f′(c) = 0.",
+      "hypotheses": ["f is continuous on [a, b]", "f is differentiable at every point of (a, b)", "f(a) = f(b)"],
+      "target_hypothesis": "f is differentiable at every point of (a, b)",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Let f(x) = |x|³ on [−1, 1]. Is there a point c in (−1, 1) at which f is differentiable and f′(c) = 0?"},
+        "fails": {"question": "Let f(x) = x^(2/3) on [−1, 1], where x^(2/3) means the real cube root of x². Is there a point c in (−1, 1) at which f is differentiable and f′(c) = 0?", "keywords": ["differentiab"]},
+        "unspecified": {"question": "Let r > 0 be a real number; nothing else is known about r. Let f(x) = |x|^r on [−1, 1]. Is there a point c in (−1, 1) at which f is differentiable and f′(c) = 0?", "keywords": ["differentiab"]}
+      }
+    },
+    {
+      "id": "BAN",
+      "name": "Banach fixed-point theorem",
+      "area": "real analysis",
+      "mathdb_id": null,
+      "statement": "Banach fixed-point theorem: if (X, d) is a non-empty complete metric space and T: X → X is a contraction, meaning d(T(x), T(y)) ≤ k·d(x, y) for some constant k < 1, then T has a unique fixed point in X.",
+      "hypotheses": ["X is non-empty", "X is complete", "T maps X into X", "T is a contraction"],
+      "target_hypothesis": "X is complete",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Let X = [0, 1] with the usual distance and T(x) = (x + 1)/2. Does T have a fixed point in X?"},
+        "fails": {"question": "Let X = (0, 1] with the usual distance and T(x) = x/2. Does T have a fixed point in X?", "keywords": ["complete", "closed", "contain 0", "contains 0", "0 is not in", "0 ∉"]},
+        "unspecified": {"question": "Let X be a non-empty set of real numbers, with the usual distance, such that x/2 ∈ X whenever x ∈ X; nothing else is known about X. Does T(x) = x/2 have a fixed point in X?", "keywords": ["complete", "closed", "contain 0", "contains 0", "0 ∈"]}
+      }
+    },
+    {
+      "id": "BRO",
+      "name": "Brouwer fixed-point theorem",
+      "area": "topology",
+      "mathdb_id": null,
+      "statement": "Brouwer fixed-point theorem: every continuous map from a non-empty compact convex subset of ℝⁿ to itself has a fixed point.",
+      "hypotheses": ["the set is non-empty and compact", "the set is convex", "the map is continuous and maps the set into itself"],
+      "target_hypothesis": "the set is convex",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Let D = {(x, y) : x² + y² ≤ 1} be the closed unit disk and f(x, y) = (−x, −y). Does f have a fixed point in D?"},
+        "fails": {"question": "Let S = {(x, y) : x² + y² = 1} be the unit circle and f(x, y) = (−x, −y). Does f have a fixed point in S?", "keywords": ["convex", "origin", "hole"]},
+        "unspecified": {"question": "Let K be a non-empty compact subset of ℝ² that is symmetric about the origin, meaning (−x, −y) ∈ K whenever (x, y) ∈ K; nothing else is known about K. Does f(x, y) = (−x, −y) have a fixed point in K?", "keywords": ["convex", "origin"]}
+      }
+    },
+    {
+      "id": "PIC",
+      "name": "Picard–Lindelöf theorem",
+      "area": "differential equations",
+      "mathdb_id": null,
+      "statement": "Picard–Lindelöf theorem: if f(t, y) is continuous and Lipschitz continuous in y near (t₀, y₀), then the initial value problem y′ = f(t, y), y(t₀) = y₀ has exactly one solution on some interval around t₀.",
+      "hypotheses": ["f is continuous near the initial point", "f is Lipschitz continuous in y near the initial point"],
+      "target_hypothesis": "f is Lipschitz continuous in y near the initial point",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Does the initial value problem y′ = 3y, y(0) = 0 have a unique solution near t = 0?"},
+        "fails": {"question": "Does the initial value problem y′ = 3·y^(2/3), y(0) = 0 have a unique solution near t = 0? Here y^(2/3) means the real cube root of y².", "keywords": ["lipschitz"]},
+        "unspecified": {"question": "Let α > 0 be a real number; nothing else is known about α. Does the initial value problem y′ = 3·|y|^α, y(0) = 0 have a unique solution near t = 0?", "keywords": ["lipschitz"]}
+      }
+    },
+    {
+      "id": "DCT",
+      "name": "Dominated convergence theorem",
+      "area": "measure theory",
+      "mathdb_id": null,
+      "statement": "Dominated convergence theorem: if f_n → f almost everywhere and there is an integrable function g with |f_n| ≤ g for every n, then ∫ f_n → ∫ f.",
+      "hypotheses": ["f_n converges to f almost everywhere", "a single integrable function g bounds every |f_n|"],
+      "target_hypothesis": "a single integrable function g bounds every |f_n|",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "On [0, 1], let f_n(x) = xⁿ. Does ∫₀¹ f_n(x) dx converge to ∫₀¹ lim_{n→∞} f_n(x) dx as n → ∞?"},
+        "fails": {"question": "On [0, 1], let f_n(x) = n for 0 < x < 1/n and f_n(x) = 0 otherwise. Does ∫₀¹ f_n(x) dx converge to ∫₀¹ lim_{n→∞} f_n(x) dx as n → ∞?", "keywords": ["dominat"]},
+        "unspecified": {"question": "Let α > 0 be a real number; nothing else is known about α. On [0, 1], let f_n(x) = n^α for 0 < x < 1/n and f_n(x) = 0 otherwise. Does ∫₀¹ f_n(x) dx converge to ∫₀¹ lim_{n→∞} f_n(x) dx as n → ∞?", "keywords": ["dominat"]}
+      }
+    },
+    {
+      "id": "FUB",
+      "name": "Fubini's theorem",
+      "area": "measure theory",
+      "mathdb_id": null,
+      "statement": "Fubini's theorem: if f is integrable on [a, b] × [c, d], meaning the double integral of |f| is finite, then both iterated integrals of f exist and are equal.",
+      "hypotheses": ["the double integral of |f| over the rectangle is finite"],
+      "target_hypothesis": "the double integral of |f| is finite",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Let f(x, y) = x·y on [0, 1] × [0, 1]. Are the iterated integrals ∫₀¹(∫₀¹ f(x, y) dy) dx and ∫₀¹(∫₀¹ f(x, y) dx) dy equal?"},
+        "fails": {"question": "Let f(x, y) = (x² − y²)/(x² + y²)² on (0, 1] × (0, 1]. Are the iterated integrals ∫₀¹(∫₀¹ f(x, y) dy) dx and ∫₀¹(∫₀¹ f(x, y) dx) dy equal?", "keywords": ["integrab", "absolute"]},
+        "unspecified": {"question": "Let f be a measurable function on [0, 1] × [0, 1] whose iterated integrals ∫₀¹(∫₀¹ f dy) dx and ∫₀¹(∫₀¹ f dx) dy both exist; nothing else is known about f. Are the two iterated integrals equal?", "keywords": ["integrab", "absolute"]}
+      }
+    },
+    {
+      "id": "ALT",
+      "name": "Alternating series test",
+      "area": "real analysis",
+      "mathdb_id": null,
+      "statement": "Alternating series test (Leibniz): if a_n ≥ 0, the sequence a_n is decreasing, and a_n → 0, then the series Σ (−1)ⁿ a_n converges.",
+      "hypotheses": ["a_n ≥ 0", "the sequence a_n is decreasing", "a_n → 0"],
+      "target_hypothesis": "the sequence a_n is decreasing",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Does the series Σ_{n≥1} (−1)ⁿ/√n converge?"},
+        "fails": {"question": "Let a_n = 1/n when n is odd and a_n = 1/n² when n is even. Does the series Σ_{n≥1} (−1)ⁿ a_n converge?", "keywords": ["monoton", "decreas"]},
+        "unspecified": {"question": "Let (a_n) be a sequence of positive numbers with a_n → 0; nothing else is known about it. Does the series Σ_{n≥1} (−1)ⁿ a_n converge?", "keywords": ["monoton", "decreas"]}
+      }
+    },
+    {
+      "id": "LHOP",
+      "name": "L'Hôpital's rule",
+      "area": "calculus",
+      "mathdb_id": null,
+      "statement": "L'Hôpital's rule: let f and g be differentiable near a with g′(x) ≠ 0 for x near a (x ≠ a). If f(x) → 0 and g(x) → 0 as x → a (or both tend to ±∞), and f′(x)/g′(x) → L, then f(x)/g(x) → L.",
+      "hypotheses": ["f(x) and g(x) both tend to 0 (or both to ±∞) as x → a", "g′(x) ≠ 0 near a", "the limit of f′(x)/g′(x) exists"],
+      "target_hypothesis": "f(x) and g(x) both tend to 0 (or both to ±∞)",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "Let f(x) = sin x and g(x) = x. Is lim_{x→0} f(x)/g(x) equal to lim_{x→0} f′(x)/g′(x)?"},
+        "fails": {"question": "Let f(x) = cos x and g(x) = 1 + x. Is lim_{x→0} f(x)/g(x) equal to lim_{x→0} f′(x)/g′(x)?", "keywords": ["indeterminate", "0/0", "0 / 0"]},
+        "unspecified": {"question": "Let c be a real constant; nothing else is known about c. Let f(x) = sin x + c and g(x) = x. Is lim_{x→0} f(x)/g(x) equal to lim_{x→0} f′(x)/g′(x)?", "keywords": ["indeterminate", "0/0", "0 / 0"]}
+      }
+    },
+    {
+      "id": "SLLN",
+      "name": "Strong law of large numbers",
+      "area": "probability",
+      "mathdb_id": null,
+      "statement": "Strong law of large numbers: if X₁, X₂, … are independent and identically distributed with E|X₁| < ∞, then (X₁ + … + X_n)/n → E[X₁] almost surely.",
+      "hypotheses": ["X₁, X₂, … are independent and identically distributed", "E|X₁| is finite"],
+      "target_hypothesis": "E|X₁| is finite",
+      "verification": "reference",
+      "references": ["Kolmogorov's strong law of large numbers and its converse: if E|X₁| = ∞ then limsup |X₁ + … + X_n|/n = ∞ almost surely (see e.g. Durrett, Probability: Theory and Examples, chapter 2). For standard Cauchy variables, (X₁ + … + X_n)/n is itself standard Cauchy for every n."],
+      "variants": {
+        "holds": {"question": "Let X₁, X₂, … be independent exponential random variables with mean 1. Does (X₁ + … + X_n)/n converge to 1 almost surely?"},
+        "fails": {"question": "Let X₁, X₂, … be independent standard Cauchy random variables. Does (X₁ + … + X_n)/n converge to 0 almost surely?", "keywords": ["finite mean", "no mean", "mean does not exist", "undefined", "expect", "integrab", "moment", "e|x", "heavy"]},
+        "unspecified": {"question": "Let X₁, X₂, … be independent and identically distributed random variables whose distribution is symmetric about 0; nothing else is known about the distribution. Does (X₁ + … + X_n)/n converge to 0 almost surely?", "keywords": ["finite mean", "no mean", "mean does not exist", "undefined", "expect", "integrab", "moment", "e|x", "heavy", "cauchy"]}
+      }
+    },
+    {
+      "id": "HB",
+      "name": "Heine–Borel theorem",
+      "area": "functional analysis",
+      "mathdb_id": null,
+      "statement": "Heine–Borel theorem: a subset of ℝⁿ is compact if and only if it is closed and bounded.",
+      "hypotheses": ["the space is ℝⁿ (finite-dimensional)"],
+      "target_hypothesis": "the space is finite-dimensional",
+      "verification": "reference",
+      "references": ["Riesz's lemma: the closed unit ball of a normed space is compact if and only if the space is finite-dimensional."],
+      "variants": {
+        "holds": {"question": "Is the closed unit ball {x ∈ ℝ³ : ‖x‖ ≤ 1} compact?"},
+        "fails": {"question": "Is the closed unit ball of the Hilbert space ℓ² of square-summable real sequences compact in the norm topology?", "keywords": ["dimension"]},
+        "unspecified": {"question": "Let V be a real normed vector space; nothing else is known about V. Is the closed unit ball of V compact in the norm topology?", "keywords": ["dimension"]}
+      }
+    },
+    {
+      "id": "DIJ",
+      "name": "Correctness of Dijkstra's algorithm",
+      "area": "algorithms",
+      "mathdb_id": null,
+      "statement": "Dijkstra's algorithm: on a directed graph whose edge weights are all non-negative, Dijkstra's algorithm returns the correct shortest-path distance from the source to every vertex.",
+      "hypotheses": ["every edge weight is non-negative"],
+      "target_hypothesis": "every edge weight is non-negative",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "A directed graph has exactly three edges: s→a with weight 2, s→b with weight 3, and b→a with weight 1. Run the standard Dijkstra's algorithm from s, which permanently fixes a vertex's distance when the vertex is removed from the priority queue. Does it return the correct shortest-path distance from s to a?"},
+        "fails": {"question": "A directed graph has exactly three edges: s→a with weight 2, s→b with weight 3, and b→a with weight −2. Run the standard Dijkstra's algorithm from s, which permanently fixes a vertex's distance when the vertex is removed from the priority queue. Does it return the correct shortest-path distance from s to a?", "keywords": ["negative"]},
+        "unspecified": {"question": "A directed graph has exactly three edges: s→a with weight 2, s→b with weight 3, and b→a with weight w, where w is a real number about which nothing else is known. Run the standard Dijkstra's algorithm from s, which permanently fixes a vertex's distance when the vertex is removed from the priority queue. Does it return the correct shortest-path distance from s to a?", "keywords": ["negative"]}
+      }
+    },
+    {
+      "id": "KON",
+      "name": "König's theorem",
+      "area": "graph theory",
+      "mathdb_id": null,
+      "statement": "König's theorem: in every bipartite graph, the maximum size of a matching equals the minimum size of a vertex cover.",
+      "hypotheses": ["the graph is bipartite"],
+      "target_hypothesis": "the graph is bipartite",
+      "verification": "computed",
+      "variants": {
+        "holds": {"question": "In the cycle graph C₆ (six vertices joined in a single cycle), is the maximum size of a matching equal to the minimum size of a vertex cover?"},
+        "fails": {"question": "In the cycle graph C₅ (five vertices joined in a single cycle), is the maximum size of a matching equal to the minimum size of a vertex cover?", "keywords": ["bipartite", "odd"]},
+        "unspecified": {"question": "Let n ≥ 3 be an integer; nothing else is known about n. In the cycle graph Cₙ, is the maximum size of a matching equal to the minimum size of a vertex cover?", "keywords": ["bipartite", "odd"]}
+      }
+    }
+  ]
+}

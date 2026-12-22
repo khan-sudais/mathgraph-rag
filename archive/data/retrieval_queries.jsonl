@@ -1,0 +1,24 @@
+{"query_id": "Q01", "text": "Find single-source shortest distances. All edges weight 1; directed cycle exists.", "split": "development"}
+{"query_id": "Q02", "text": "Find single-source shortest distances. Unequal nonnegative weights; directed cycle exists.", "split": "development"}
+{"query_id": "Q03", "text": "Find single-source shortest distances. Negative edge; no reachable negative cycle; directed cycle exists.", "split": "development"}
+{"query_id": "Q04", "text": "Find single-source shortest distances. Negative edge; DAG.", "split": "development"}
+{"query_id": "Q05", "text": "Find single-source shortest distances. Weights unknown; directed cycle exists; cycle weight status unknown.", "split": "development"}
+{"query_id": "Q06", "text": "Find single-source shortest distances. Weights unknown; DAG.", "split": "development"}
+{"query_id": "Q07", "text": "Find reachable vertices from an existing source in a finite directed graph.", "split": "development"}
+{"query_id": "Q08", "text": "Find reachable vertices from an existing source in a finite undirected graph.", "split": "development"}
+{"query_id": "Q09", "text": "Find reachable vertices in a finite directed graph; source validity is unspecified.", "split": "development"}
+{"query_id": "Q10", "text": "Return a topological ordering of a finite DAG.", "split": "development"}
+{"query_id": "Q11", "text": "Return a topological ordering of a finite directed graph with a directed cycle.", "split": "development"}
+{"query_id": "Q12", "text": "Return a topological ordering of a finite digraph of unknown acyclicity.", "split": "development"}
+{"query_id": "Q13", "text": "Partition a finite directed graph into strongly connected components.", "split": "development"}
+{"query_id": "Q14", "text": "Apply directed strong-component methods to a finite undirected graph without converting it.", "split": "development"}
+{"query_id": "Q15", "text": "Partition a finite undirected graph into ordinary connected components.", "split": "development"}
+{"query_id": "Q16", "text": "Apply ordinary undirected-component methods to a finite digraph without converting it.", "split": "development"}
+{"query_id": "Q17", "text": "Find an MST of a finite nonempty connected undirected graph with real weights, including negatives.", "split": "development"}
+{"query_id": "Q18", "text": "Find a spanning tree of minimum weight in a finite nonempty disconnected undirected real-weight graph.", "split": "development"}
+{"query_id": "Q19", "text": "Find an MST of a finite nonempty undirected graph with real weights; connectivity is unknown.", "split": "development"}
+{"query_id": "Q20", "text": "Find all-pairs distances in a finite directed real-weight graph with negative edges and no negative cycle anywhere.", "split": "development"}
+{"query_id": "Q21", "text": "Find all-pairs finite distances in a finite directed real-weight graph with a negative cycle somewhere.", "split": "development"}
+{"query_id": "Q22", "text": "Find all-pairs distances in a finite directed real-weight graph with unknown global negative-cycle status; no cycle reachable from a particular source.", "split": "development"}
+{"query_id": "Q23", "text": "Find reflexive reachability for every ordered pair in a finite directed graph.", "split": "development"}
+{"query_id": "Q24", "text": "Find reflexive reachability using directed-graph closure on a finite undirected graph without conversion.", "split": "development"}

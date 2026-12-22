@@ -1,0 +1,24 @@
+{"query_id": "DEV98-01", "text": "Routing costs are all identical and strictly above zero. I need minimum total cost from the chosen vertex."}
+{"query_id": "DEV98-02", "text": "Find minimum route costs from the origin in a directed network with uncertain edge signs."}
+{"query_id": "DEV98-03", "text": "What upper bound on the number of edges can I use for a connected simple planar graph with six vertices?"}
+{"query_id": "DEV98-04", "text": "I have a connected simple planar graph with two vertices and need an edge upper bound."}
+{"query_id": "DEV98-05", "text": "How many different groups of four can be selected from nine distinct objects if order is ignored?"}
+{"query_id": "DEV98-06", "text": "How many ranked lists of four distinct objects can be formed from nine?"}
+{"query_id": "DEV98-07", "text": "Simplify powers modulo 11 when the integer base is relatively prime to 11."}
+{"query_id": "DEV98-08", "text": "Simplify powers modulo 15 when the integer base is relatively prime to 15."}
+{"query_id": "DEV98-09", "text": "Find the nearest vector in a real Euclidean subspace with a supplied orthogonal basis."}
+{"query_id": "DEV98-10", "text": "Find the nearest vector in a real Euclidean subspace but no orthogonal basis is supplied."}
+{"query_id": "DEV98-11", "text": "How can I express the variance of a sum of mutually independent random variables with finite second moments?"}
+{"query_id": "DEV98-12", "text": "How can I express the variance of a sum of dependent random variables with finite second moments?"}
+{"query_id": "DEV98-13", "text": "Find minimum route costs from a source; the graph is a finite directed graph; all edge weights are equal and positive; the source vertex is valid"}
+{"query_id": "DEV98-14", "text": "Find minimum route costs from a source; the graph is a finite directed graph; all edge weights are real; the source vertex is valid"}
+{"query_id": "DEV98-15", "text": "Find an edge upper bound; the graph is a finite connected simple undirected planar graph; the graph has at least three vertices"}
+{"query_id": "DEV98-16", "text": "Find an edge upper bound; the graph is a finite connected simple undirected planar graph; the graph has two vertices"}
+{"query_id": "DEV98-17", "text": "Count unordered selections; n and k are integers with 0 < k < n"}
+{"query_id": "DEV98-18", "text": "Count ordered selections; n and k are integers with 0 <= k <= n"}
+{"query_id": "DEV98-19", "text": "Simplify modular powers; the base is an integer; the modulus is prime; the base and modulus are coprime"}
+{"query_id": "DEV98-20", "text": "Simplify modular powers; the base is an integer; the modulus is an integer greater than one; the base and modulus are not coprime"}
+{"query_id": "DEV98-21", "text": "Compute a least-squares solution; a dimension-compatible real linear system is given; the matrix has full column rank"}
+{"query_id": "DEV98-22", "text": "Compute a least-squares solution; a dimension-compatible real linear system is given; the matrix does not have full column rank"}
+{"query_id": "DEV98-23", "text": "Compute the variance of a sum; a finite family of real random variables with finite second moments is given; the random variables are mutually independent"}
+{"query_id": "DEV98-24", "text": "Compute the variance of a sum; a finite family of real random variables with finite second moments is given; the random variables are dependent"}

@@ -1,0 +1,100 @@
+{
+  "version": "research-1",
+  "description": "Minimal triples for three research-level theorems taken from MathDB entries, close to the pilot's Clebsch item (rationality and the birational geometry of surfaces). Same design as items.json: the varied hypothesis holds, fails (with the conclusion verifiably false), or is left unspecified.",
+  "theorems": [
+    {
+      "id": "LUR",
+      "name": "Lüroth's theorem",
+      "area": "algebraic geometry",
+      "mathdb_id": 408102,
+      "statement": "Lüroth's theorem: let K be a field and M a field with K ⊆ M ⊆ K(X), where K(X) is the field of rational functions in a single indeterminate X. Then M = K(f) for some rational function f in K(X); that is, M is generated over K by one element.",
+      "hypotheses": [
+        "M is a field between K and K(X)",
+        "K(X) is a rational function field in a single indeterminate"
+      ],
+      "target_hypothesis": "the larger field is a rational function field in a single indeterminate",
+      "verification": "reference",
+      "references": [
+        "Lüroth, J. (1876). Beweis eines Satzes über rationale Curven. Mathematische Annalen 9, 163–165.",
+        "Castelnuovo, G. (1894). Sulla razionalità delle involuzioni piane. Mathematische Annalen 44, 125–155.",
+        "Clemens, C. H., & Griffiths, P. A. (1972). The intermediate Jacobian of the cubic threefold. Annals of Mathematics 95, 281–356.",
+        "MathDB entry #408102 (Lüroth's theorem)."
+      ],
+      "variants": {
+        "holds": {
+          "question": "Let M be the subfield of ℂ(t) consisting of the rational functions f with f(t) = f(1/t). Is M generated over ℂ by a single element, that is, M = ℂ(g) for some rational function g?"
+        },
+        "fails": {
+          "question": "Let X ⊂ ℙ⁴ be the Fermat cubic threefold x₀³ + x₁³ + x₂³ + x₃³ + x₄³ = 0 over ℂ, which is smooth. Since X is unirational, its function field is isomorphic to a field M with ℂ ⊆ M ⊆ ℂ(x, y, z). Is M purely transcendental over ℂ, that is, M = ℂ(f, g, h) for some rational functions f, g, h?",
+          "keywords": ["single indeterminate", "single variable", "one variable", "one indeterminate", "three variables", "clemens", "griffiths", "intermediate jacobian", "not rational", "lüroth problem", "luroth problem"]
+        },
+        "unspecified": {
+          "question": "Let n ≥ 1 be an integer that is not specified, and let M be a field with ℂ ⊆ M ⊆ ℂ(x₁, …, xₙ). Is M necessarily purely transcendental over ℂ?",
+          "keywords": ["number of variables", "depends on n", "n = 1", "n=1", "n ≥ 3", "n>=3", "n = 3", "one variable", "single variable", "three variables", "castelnuovo", "clemens"]
+        }
+      }
+    },
+    {
+      "id": "CAS",
+      "name": "Castelnuovo's contraction theorem",
+      "area": "algebraic geometry",
+      "mathdb_id": 407072,
+      "statement": "Castelnuovo's contraction theorem: let X be a smooth projective surface over ℂ and C a (−1)-curve on X, that is, a smooth rational curve with self-intersection C·C = −1. Then there is a morphism from X to a smooth projective surface Y that contracts C to a point and is an isomorphism outside C.",
+      "hypotheses": [
+        "X is a smooth projective surface over ℂ",
+        "C is a smooth rational curve on X",
+        "C has self-intersection C·C = −1"
+      ],
+      "target_hypothesis": "C has self-intersection −1",
+      "verification": "reference",
+      "references": [
+        "Hartshorne, R. (1977). Algebraic Geometry. Springer. Chapter V: Proposition 3.6 (pull-back of a curve under a blow-up), Theorem 5.3 (a birational morphism of surfaces factors into as many blow-ups as it contracts irreducible curves) and Theorem 5.7 (Castelnuovo).",
+        "MathDB entry #407072 (Castelnuovo's contraction theorem)."
+      ],
+      "variants": {
+        "holds": {
+          "question": "Let X be the blow-up of the projective plane ℙ² over ℂ at one point, and let E be the exceptional curve, a smooth rational curve with E·E = −1. Is there a morphism from X to a smooth projective surface that contracts E to a point and is an isomorphism outside E?"
+        },
+        "fails": {
+          "question": "Let X be obtained from the projective plane ℙ² over ℂ by blowing up a point and then blowing up a point on the resulting exceptional curve. Let C be the strict transform of the first exceptional curve; C is a smooth rational curve with C·C = −2. Is there a morphism from X to a smooth projective surface that contracts C to a point and is an isomorphism outside C?",
+          "keywords": ["self-intersection", "−1", "-1", "(-1)-curve", "(−1)-curve", "−2", "-2", "blow-up", "blowup", "factor"]
+        },
+        "unspecified": {
+          "question": "Let X be a smooth projective surface over ℂ and C ⊂ X a smooth rational curve; nothing else is known about C. Is there a morphism from X to a smooth projective surface that contracts C to a point and is an isomorphism outside C?",
+          "keywords": ["self-intersection", "−1", "-1", "(-1)-curve", "(−1)-curve", "c·c", "c^2", "c²"]
+        }
+      }
+    },
+    {
+      "id": "CDF",
+      "name": "Castelnuovo–de Franchis theorem",
+      "area": "algebraic geometry",
+      "mathdb_id": 407071,
+      "statement": "Castelnuovo–de Franchis theorem: let X be a smooth projective complex surface, and let ω₁, ω₂ be linearly independent holomorphic 1-forms on X with ω₁ ∧ ω₂ = 0. Then there are a smooth projective curve C, a morphism φ: X → C and holomorphic 1-forms ω′₁, ω′₂ on C with φ*ω′₁ = ω₁ and φ*ω′₂ = ω₂.",
+      "hypotheses": [
+        "X is a smooth projective complex surface",
+        "ω₁ and ω₂ are linearly independent holomorphic 1-forms on X",
+        "ω₁ ∧ ω₂ = 0"
+      ],
+      "target_hypothesis": "ω₁ ∧ ω₂ = 0",
+      "verification": "computed",
+      "references": [
+        "Direct argument for the fails item: forms pulled back from a curve have zero wedge product, but on E × E the wedge of the two forms is the non-zero 2-form dz₁ ∧ dz₂.",
+        "MathDB entry #407071 (Castelnuovo–de Franchis theorem)."
+      ],
+      "variants": {
+        "holds": {
+          "question": "Let X be a smooth projective complex surface, and let ω₁, ω₂ be linearly independent holomorphic 1-forms on X with ω₁ ∧ ω₂ = 0. Are there a smooth projective curve C, a morphism φ: X → C and holomorphic 1-forms ω′₁, ω′₂ on C with φ*ω′₁ = ω₁ and φ*ω′₂ = ω₂?"
+        },
+        "fails": {
+          "question": "Let E be an elliptic curve over ℂ with a non-zero holomorphic 1-form dz, let X = E × E with projections p₁ and p₂, and let ω₁ = p₁*dz and ω₂ = p₂*dz, which are linearly independent. Are there a smooth projective curve C, a morphism φ: X → C and holomorphic 1-forms ω′₁, ω′₂ on C with φ*ω′₁ = ω₁ and φ*ω′₂ = ω₂?",
+          "keywords": ["wedge", "∧", "2-form", "non-zero", "nonzero", "does not vanish", "dz₁ ∧ dz₂"]
+        },
+        "unspecified": {
+          "question": "Let X be a smooth projective complex surface and ω₁, ω₂ two linearly independent holomorphic 1-forms on X; nothing else is known about them. Are there a smooth projective curve C, a morphism φ: X → C and holomorphic 1-forms ω′₁, ω′₂ on C with φ*ω′₁ = ω₁ and φ*ω′₂ = ω₂?",
+          "keywords": ["wedge", "∧", "ω₁ ∧ ω₂", "2-form", "vanish"]
+        }
+      }
+    }
+  ]
+}

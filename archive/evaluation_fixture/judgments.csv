@@ -1,0 +1,7 @@
+query_id,statement_id,relevance,applicability,reviewer,evidence_locator,rationale
+A,x,direct,applicable,synthetic,fixture,fixture
+A,y,supporting,applicable,synthetic,fixture,fixture
+A,z,irrelevant,not_applicable,synthetic,fixture,fixture
+B,x,direct,contradicted,synthetic,fixture,fixture
+B,y,direct,conditional,synthetic,fixture,fixture
+B,z,irrelevant,not_applicable,synthetic,fixture,fixture

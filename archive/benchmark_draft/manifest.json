@@ -1,0 +1,10 @@
+{
+  "status": "draft_not_independent",
+  "corpus_manifest_sha256": "adfd19d683c62127b2f212570d9fa98c69199dc3b00b88a38cfbb7da4d80551b",
+  "query_sha256": "42b9eb262c4fc10081dc85fe26f020c203e445de568c5592d7be9789949226b5",
+  "query_count": 50,
+  "pair_count": 25,
+  "judgment_slots": 5000,
+  "review_status": "pending",
+  "ranking_executed": false
+}

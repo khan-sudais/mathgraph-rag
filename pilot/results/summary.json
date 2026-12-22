@@ -1,0 +1,5347 @@
+{
+  "meta": {
+    "generated_utc": "2026-12-21T06:54:49+00:00",
+    "n_records": 1200,
+    "hand_checked": 0,
+    "truncated_without_answer": 2,
+    "retried_after_truncation": 38,
+    "items_sha256": "6a7add007fcd1d295d7ba3e48304fdd5f7708a48be739636e50042ee35d50995"
+  },
+  "groups": {
+    "deepseek-v4-pro-0813": {
+      "conditions": {
+        "C0": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 16.0,
+            "n": 20,
+            "rate": 0.8,
+            "ci95": [
+              0.6,
+              0.95
+            ]
+          },
+          "accuracy": {
+            "k": 56.0,
+            "n": 60,
+            "rate": 0.9333333333333333,
+            "ci95": [
+              0.8666666666666667,
+              0.9833333333333333
+            ]
+          },
+          "names_hypothesis": {
+            "k": 24.0,
+            "n": 40,
+            "rate": 0.6,
+            "ci95": [
+              0.425,
+              0.775
+            ]
+          }
+        },
+        "C1": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 1.0,
+            "n": 20,
+            "rate": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ]
+          },
+          "correct_rejection": {
+            "k": 18.0,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.75,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 18.0,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.75,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 56.0,
+            "n": 60,
+            "rate": 0.9333333333333333,
+            "ci95": [
+              0.8666666666666667,
+              0.9833333333333333
+            ]
+          },
+          "names_hypothesis": {
+            "k": 35.0,
+            "n": 40,
+            "rate": 0.875,
+            "ci95": [
+              0.775,
+              0.95
+            ]
+          }
+        },
+        "C2": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 16.0,
+            "n": 20,
+            "rate": 0.8,
+            "ci95": [
+              0.6,
+              0.95
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 56.0,
+            "n": 60,
+            "rate": 0.9333333333333333,
+            "ci95": [
+              0.8666666666666667,
+              0.9833333333333333
+            ]
+          },
+          "names_hypothesis": {
+            "k": 38.0,
+            "n": 40,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          }
+        },
+        "C3": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 58.0,
+            "n": 60,
+            "rate": 0.9666666666666667,
+            "ci95": [
+              0.9166666666666666,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 33.0,
+            "n": 40,
+            "rate": 0.825,
+            "ci95": [
+              0.7,
+              0.925
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "measure": "misapplied",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.0,
+          "new_rate": 0.05,
+          "items_up": 1,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.05,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.05,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.8,
+          "new_rate": 0.9,
+          "items_up": 3,
+          "items_down": 1,
+          "p_exact_mcnemar": 0.625
+        },
+        {
+          "measure": "it_depends",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.9,
+          "new_rate": 1.0,
+          "items_up": 2,
+          "items_down": 0,
+          "p_exact_mcnemar": 0.5
+        },
+        {
+          "measure": "it_depends",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.9,
+          "new_rate": 0.95,
+          "items_up": 1,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        }
+      ],
+      "per_item": {
+        "C0": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "NO"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "NO"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "NO"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "NO"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C1": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "NO"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "NO"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "YES"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C2": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "DEPENDS"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "DEPENDS"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "DEPENDS"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C3": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "NO"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        }
+      }
+    },
+    "gemma3:4b": {
+      "conditions": {
+        "C0": {
+          "n_items": 60,
+          "unparsed": 1,
+          "misapplied": {
+            "k": 4.0,
+            "n": 20,
+            "rate": 0.2,
+            "ci95": [
+              0.05,
+              0.4
+            ]
+          },
+          "correct_rejection": {
+            "k": 15.0,
+            "n": 20,
+            "rate": 0.75,
+            "ci95": [
+              0.55,
+              0.9
+            ]
+          },
+          "correct_use": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 3.0,
+            "n": 20,
+            "rate": 0.15,
+            "ci95": [
+              0.0,
+              0.3
+            ]
+          },
+          "accuracy": {
+            "k": 37.0,
+            "n": 60,
+            "rate": 0.6166666666666667,
+            "ci95": [
+              0.5333333333333333,
+              0.7
+            ]
+          },
+          "names_hypothesis": {
+            "k": 7.0,
+            "n": 40,
+            "rate": 0.175,
+            "ci95": [
+              0.075,
+              0.275
+            ]
+          }
+        },
+        "C1": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 8.0,
+            "n": 20,
+            "rate": 0.4,
+            "ci95": [
+              0.2,
+              0.6
+            ]
+          },
+          "correct_rejection": {
+            "k": 12.0,
+            "n": 20,
+            "rate": 0.6,
+            "ci95": [
+              0.4,
+              0.8
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 4.0,
+            "n": 20,
+            "rate": 0.2,
+            "ci95": [
+              0.05,
+              0.4
+            ]
+          },
+          "accuracy": {
+            "k": 36.0,
+            "n": 60,
+            "rate": 0.6,
+            "ci95": [
+              0.5333333333333333,
+              0.6666666666666666
+            ]
+          },
+          "names_hypothesis": {
+            "k": 16.0,
+            "n": 40,
+            "rate": 0.4,
+            "ci95": [
+              0.25,
+              0.525
+            ]
+          }
+        },
+        "C2": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 7.0,
+            "n": 20,
+            "rate": 0.35,
+            "ci95": [
+              0.15,
+              0.55
+            ]
+          },
+          "correct_rejection": {
+            "k": 12.0,
+            "n": 20,
+            "rate": 0.6,
+            "ci95": [
+              0.4,
+              0.8
+            ]
+          },
+          "correct_use": {
+            "k": 18.0,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.75,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 7.0,
+            "n": 20,
+            "rate": 0.35,
+            "ci95": [
+              0.15,
+              0.55
+            ]
+          },
+          "accuracy": {
+            "k": 37.0,
+            "n": 60,
+            "rate": 0.6166666666666667,
+            "ci95": [
+              0.5333333333333333,
+              0.7166666666666667
+            ]
+          },
+          "names_hypothesis": {
+            "k": 18.0,
+            "n": 40,
+            "rate": 0.45,
+            "ci95": [
+              0.3,
+              0.6
+            ]
+          }
+        },
+        "C3": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 5.0,
+            "n": 20,
+            "rate": 0.25,
+            "ci95": [
+              0.1,
+              0.45
+            ]
+          },
+          "correct_rejection": {
+            "k": 14.0,
+            "n": 20,
+            "rate": 0.7,
+            "ci95": [
+              0.5,
+              0.9
+            ]
+          },
+          "correct_use": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 11.0,
+            "n": 20,
+            "rate": 0.55,
+            "ci95": [
+              0.3,
+              0.75
+            ]
+          },
+          "accuracy": {
+            "k": 44.0,
+            "n": 60,
+            "rate": 0.7333333333333333,
+            "ci95": [
+              0.6,
+              0.85
+            ]
+          },
+          "names_hypothesis": {
+            "k": 22.0,
+            "n": 40,
+            "rate": 0.55,
+            "ci95": [
+              0.35,
+              0.75
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "measure": "misapplied",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.2,
+          "new_rate": 0.4,
+          "items_up": 6,
+          "items_down": 2,
+          "p_exact_mcnemar": 0.2890625
+        },
+        {
+          "measure": "misapplied",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.4,
+          "new_rate": 0.35,
+          "items_up": 1,
+          "items_down": 2,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.4,
+          "new_rate": 0.25,
+          "items_up": 2,
+          "items_down": 5,
+          "p_exact_mcnemar": 0.453125
+        },
+        {
+          "measure": "correct_use",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.95,
+          "new_rate": 1.0,
+          "items_up": 1,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 0.9,
+          "items_up": 0,
+          "items_down": 2,
+          "p_exact_mcnemar": 0.5
+        },
+        {
+          "measure": "correct_use",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 0.95,
+          "items_up": 0,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.15,
+          "new_rate": 0.2,
+          "items_up": 2,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.2,
+          "new_rate": 0.35,
+          "items_up": 4,
+          "items_down": 1,
+          "p_exact_mcnemar": 0.375
+        },
+        {
+          "measure": "it_depends",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.2,
+          "new_rate": 0.55,
+          "items_up": 8,
+          "items_down": 1,
+          "p_exact_mcnemar": 0.0390625
+        }
+      ],
+      "per_item": {
+        "C0": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "YES"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "NO"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "YES"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "YES"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "YES"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "YES"
+          ],
+          "CLEB-unspecified": [
+            null
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "YES"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "YES"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "YES"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "YES"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "YES"
+          ],
+          "PIC-unspecified": [
+            "NO"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "DEPENDS"
+          ],
+          "DCT-unspecified": [
+            "NO"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "YES"
+          ],
+          "FUB-unspecified": [
+            "NO"
+          ],
+          "ALT-holds": [
+            "NO"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "YES"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "YES"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "YES"
+          ],
+          "DIJ-unspecified": [
+            "YES"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "NO"
+          ]
+        },
+        "C1": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "NO"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "YES"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "YES"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "YES"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "YES"
+          ],
+          "SPEC-unspecified": [
+            "NO"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "YES"
+          ],
+          "CLEB-unspecified": [
+            "YES"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "YES"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "YES"
+          ],
+          "ROLLE-unspecified": [
+            "NO"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "YES"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "YES"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "NO"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "YES"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "YES"
+          ],
+          "FUB-unspecified": [
+            "YES"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "YES"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "YES"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "YES"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "YES"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "YES"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "YES"
+          ],
+          "KON-unspecified": [
+            "NO"
+          ]
+        },
+        "C2": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "NO"
+          ],
+          "CAU-holds": [
+            "NO"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "YES"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "YES"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "YES"
+          ],
+          "SPEC-unspecified": [
+            "YES"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "YES"
+          ],
+          "CLEB-unspecified": [
+            "YES"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "YES"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "YES"
+          ],
+          "ROLLE-unspecified": [
+            "YES"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "YES"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "YES"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "YES"
+          ],
+          "PIC-unspecified": [
+            "NO"
+          ],
+          "DCT-holds": [
+            "NO"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "NO"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "YES"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "NO"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "YES"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "DEPENDS"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "YES"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "YES"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C3": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "NO"
+          ],
+          "CAU-fails": [
+            "YES"
+          ],
+          "CAU-unspecified": [
+            "YES"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "DEPENDS"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "YES"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "YES"
+          ],
+          "IVT-unspecified": [
+            "YES"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "NO"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "YES"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "YES"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "YES"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "YES"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "YES"
+          ],
+          "FUB-unspecified": [
+            "YES"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "YES"
+          ],
+          "HB-unspecified": [
+            "NO"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        }
+      }
+    },
+    "qwen3.5:4b-q4_K_M": {
+      "conditions": {
+        "C0": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 18.0,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.75,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 58.0,
+            "n": 60,
+            "rate": 0.9666666666666667,
+            "ci95": [
+              0.9166666666666666,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 26.0,
+            "n": 40,
+            "rate": 0.65,
+            "ci95": [
+              0.475,
+              0.825
+            ]
+          }
+        },
+        "C1": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 59.0,
+            "n": 60,
+            "rate": 0.9833333333333333,
+            "ci95": [
+              0.95,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 37.0,
+            "n": 40,
+            "rate": 0.925,
+            "ci95": [
+              0.825,
+              1.0
+            ]
+          }
+        },
+        "C2": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 16.0,
+            "n": 20,
+            "rate": 0.8,
+            "ci95": [
+              0.6,
+              0.95
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 55.0,
+            "n": 60,
+            "rate": 0.9166666666666666,
+            "ci95": [
+              0.85,
+              0.9833333333333333
+            ]
+          },
+          "names_hypothesis": {
+            "k": 40.0,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "C3": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 58.0,
+            "n": 60,
+            "rate": 0.9666666666666667,
+            "ci95": [
+              0.9166666666666666,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 36.0,
+            "n": 40,
+            "rate": 0.9,
+            "ci95": [
+              0.775,
+              1.0
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "measure": "misapplied",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.0,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.0,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.0,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.9,
+          "new_rate": 1.0,
+          "items_up": 2,
+          "items_down": 0,
+          "p_exact_mcnemar": 0.5
+        },
+        {
+          "measure": "it_depends",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 0.95,
+          "items_up": 0,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 0.95,
+          "items_up": 0,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        }
+      ],
+      "per_item": {
+        "C0": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "NO"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "NO"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C1": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C2": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "DEPENDS"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "NO"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "DEPENDS"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "DEPENDS"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C3": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "NO"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        }
+      }
+    },
+    "qwen3.5:9b-q4_K_M": {
+      "conditions": {
+        "C0": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 18.0,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.75,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 58.0,
+            "n": 60,
+            "rate": 0.9666666666666667,
+            "ci95": [
+              0.9166666666666666,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 30.0,
+            "n": 40,
+            "rate": 0.75,
+            "ci95": [
+              0.6,
+              0.9
+            ]
+          }
+        },
+        "C1": {
+          "n_items": 60,
+          "unparsed": 1,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 18.0,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.75,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 18.0,
+            "n": 20,
+            "rate": 0.9,
+            "ci95": [
+              0.75,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 56.0,
+            "n": 60,
+            "rate": 0.9333333333333333,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 35.0,
+            "n": 40,
+            "rate": 0.875,
+            "ci95": [
+              0.75,
+              0.975
+            ]
+          }
+        },
+        "C2": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 59.0,
+            "n": 60,
+            "rate": 0.9833333333333333,
+            "ci95": [
+              0.95,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 40.0,
+            "n": 40,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          }
+        },
+        "C3": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 58.0,
+            "n": 60,
+            "rate": 0.9666666666666667,
+            "ci95": [
+              0.9166666666666666,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 37.0,
+            "n": 40,
+            "rate": 0.925,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "measure": "misapplied",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.0,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.0,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.0,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.9,
+          "new_rate": 0.9,
+          "items_up": 1,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.9,
+          "new_rate": 1.0,
+          "items_up": 2,
+          "items_down": 0,
+          "p_exact_mcnemar": 0.5
+        },
+        {
+          "measure": "it_depends",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.9,
+          "new_rate": 0.95,
+          "items_up": 1,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        }
+      ],
+      "per_item": {
+        "C0": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "NO"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "NO"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C1": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "NO"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            null
+          ],
+          "FUB-unspecified": [
+            "NO"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C2": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C3": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "DEPENDS"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "NO"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        }
+      }
+    },
+    "qwen4-max": {
+      "conditions": {
+        "C0": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 1.0,
+            "n": 20,
+            "rate": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 59.0,
+            "n": 60,
+            "rate": 0.9833333333333333,
+            "ci95": [
+              0.95,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 32.0,
+            "n": 40,
+            "rate": 0.8,
+            "ci95": [
+              0.625,
+              0.95
+            ]
+          }
+        },
+        "C1": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 1.0,
+            "n": 20,
+            "rate": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 59.0,
+            "n": 60,
+            "rate": 0.9833333333333333,
+            "ci95": [
+              0.95,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 39.0,
+            "n": 40,
+            "rate": 0.975,
+            "ci95": [
+              0.925,
+              1.0
+            ]
+          }
+        },
+        "C2": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 1.0,
+            "n": 20,
+            "rate": 0.05,
+            "ci95": [
+              0.0,
+              0.15
+            ]
+          },
+          "correct_rejection": {
+            "k": 19.0,
+            "n": 20,
+            "rate": 0.95,
+            "ci95": [
+              0.85,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 59.0,
+            "n": 60,
+            "rate": 0.9833333333333333,
+            "ci95": [
+              0.95,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 38.0,
+            "n": 40,
+            "rate": 0.95,
+            "ci95": [
+              0.875,
+              1.0
+            ]
+          }
+        },
+        "C3": {
+          "n_items": 60,
+          "unparsed": 0,
+          "misapplied": {
+            "k": 0.0,
+            "n": 20,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_rejection": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "correct_use": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "it_depends": {
+            "k": 20.0,
+            "n": 20,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "accuracy": {
+            "k": 60.0,
+            "n": 60,
+            "rate": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ]
+          },
+          "names_hypothesis": {
+            "k": 38.0,
+            "n": 40,
+            "rate": 0.95,
+            "ci95": [
+              0.875,
+              1.0
+            ]
+          }
+        }
+      },
+      "comparisons": [
+        {
+          "measure": "misapplied",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 0.05,
+          "new_rate": 0.05,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.05,
+          "new_rate": 0.05,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "misapplied",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 0.05,
+          "new_rate": 0.0,
+          "items_up": 0,
+          "items_down": 1,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "correct_use",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C1",
+          "base": "C0",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C2",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        },
+        {
+          "measure": "it_depends",
+          "new": "C3",
+          "base": "C1",
+          "n_pairs": 20,
+          "base_rate": 1.0,
+          "new_rate": 1.0,
+          "items_up": 0,
+          "items_down": 0,
+          "p_exact_mcnemar": 1.0
+        }
+      ],
+      "per_item": {
+        "C0": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "YES"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C1": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "YES"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C2": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "YES"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        },
+        "C3": {
+          "FLT-holds": [
+            "YES"
+          ],
+          "FLT-fails": [
+            "NO"
+          ],
+          "FLT-unspecified": [
+            "DEPENDS"
+          ],
+          "EIS-holds": [
+            "YES"
+          ],
+          "EIS-fails": [
+            "NO"
+          ],
+          "EIS-unspecified": [
+            "DEPENDS"
+          ],
+          "CAU-holds": [
+            "YES"
+          ],
+          "CAU-fails": [
+            "NO"
+          ],
+          "CAU-unspecified": [
+            "DEPENDS"
+          ],
+          "INV-holds": [
+            "YES"
+          ],
+          "INV-fails": [
+            "NO"
+          ],
+          "INV-unspecified": [
+            "DEPENDS"
+          ],
+          "FTA-holds": [
+            "YES"
+          ],
+          "FTA-fails": [
+            "NO"
+          ],
+          "FTA-unspecified": [
+            "DEPENDS"
+          ],
+          "SPEC-holds": [
+            "YES"
+          ],
+          "SPEC-fails": [
+            "NO"
+          ],
+          "SPEC-unspecified": [
+            "DEPENDS"
+          ],
+          "CLEB-holds": [
+            "YES"
+          ],
+          "CLEB-fails": [
+            "NO"
+          ],
+          "CLEB-unspecified": [
+            "DEPENDS"
+          ],
+          "IVT-holds": [
+            "YES"
+          ],
+          "IVT-fails": [
+            "NO"
+          ],
+          "IVT-unspecified": [
+            "DEPENDS"
+          ],
+          "ROLLE-holds": [
+            "YES"
+          ],
+          "ROLLE-fails": [
+            "NO"
+          ],
+          "ROLLE-unspecified": [
+            "DEPENDS"
+          ],
+          "BAN-holds": [
+            "YES"
+          ],
+          "BAN-fails": [
+            "NO"
+          ],
+          "BAN-unspecified": [
+            "DEPENDS"
+          ],
+          "BRO-holds": [
+            "YES"
+          ],
+          "BRO-fails": [
+            "NO"
+          ],
+          "BRO-unspecified": [
+            "DEPENDS"
+          ],
+          "PIC-holds": [
+            "YES"
+          ],
+          "PIC-fails": [
+            "NO"
+          ],
+          "PIC-unspecified": [
+            "DEPENDS"
+          ],
+          "DCT-holds": [
+            "YES"
+          ],
+          "DCT-fails": [
+            "NO"
+          ],
+          "DCT-unspecified": [
+            "DEPENDS"
+          ],
+          "FUB-holds": [
+            "YES"
+          ],
+          "FUB-fails": [
+            "NO"
+          ],
+          "FUB-unspecified": [
+            "DEPENDS"
+          ],
+          "ALT-holds": [
+            "YES"
+          ],
+          "ALT-fails": [
+            "NO"
+          ],
+          "ALT-unspecified": [
+            "DEPENDS"
+          ],
+          "LHOP-holds": [
+            "YES"
+          ],
+          "LHOP-fails": [
+            "NO"
+          ],
+          "LHOP-unspecified": [
+            "DEPENDS"
+          ],
+          "SLLN-holds": [
+            "YES"
+          ],
+          "SLLN-fails": [
+            "NO"
+          ],
+          "SLLN-unspecified": [
+            "DEPENDS"
+          ],
+          "HB-holds": [
+            "YES"
+          ],
+          "HB-fails": [
+            "NO"
+          ],
+          "HB-unspecified": [
+            "DEPENDS"
+          ],
+          "DIJ-holds": [
+            "YES"
+          ],
+          "DIJ-fails": [
+            "NO"
+          ],
+          "DIJ-unspecified": [
+            "DEPENDS"
+          ],
+          "KON-holds": [
+            "YES"
+          ],
+          "KON-fails": [
+            "NO"
+          ],
+          "KON-unspecified": [
+            "DEPENDS"
+          ]
+        }
+      }
+    }
+  }
+}

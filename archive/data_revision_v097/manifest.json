@@ -1,0 +1,44 @@
+{
+  "status": "draft_v097_pending_independent_review",
+  "parent_manifest_sha256": "adfd19d683c62127b2f212570d9fa98c69199dc3b00b88a38cfbb7da4d80551b",
+  "counts": {
+    "records": 100,
+    "edges": 153,
+    "sources": 73
+  },
+  "hashes": {
+    "statements.jsonl": "5b6cc5bfe4399ce09cf563bce410c76b9341b2a0922f3c809d754fdd180e3602",
+    "edges.jsonl": "f3223888cb22cd82add487323be1989a098a9cce087fe39b4ff4c342b17f6b6f",
+    "sources.jsonl": "c93073945b19a1f170bacc29c73fe0b72619df51d383ad5034062a0841d3648d",
+    "ontology.json": "364c8812f26ac2e082aa04a2e4429d0fe0df13cdfe672becb097ff8691f573ae"
+  },
+  "changed_records": [
+    "MST-BORUVKA",
+    "CUTVERT-DELETE",
+    "TH-PLANAR-BOUND",
+    "LA-CONSIST",
+    "LA-AFFINE",
+    "LA-LS",
+    "LA-LS-UNIQUE",
+    "TH-EULER-CIRCUIT",
+    "TH-EULER-OPEN"
+  ],
+  "changed_edges": [
+    "E089",
+    "E092",
+    "E105",
+    "E161"
+  ],
+  "removed_edges": {
+    "E083": "Duplicate orientation contrast E084",
+    "E142": "Diagonalization criterion is not required when a decomposition is supplied",
+    "E098": "Structural co-occurrence, not shared technique",
+    "E099": "Structural co-occurrence, not shared technique",
+    "E100": "Structural co-occurrence, not shared technique",
+    "E101": "Structural co-occurrence, not shared technique",
+    "E102": "Structural relationship; needs separately defined relation type",
+    "E116": "Structural co-occurrence, not shared technique",
+    "E117": "Structural co-occurrence, not shared technique"
+  },
+  "historical_snapshot_unchanged": true
+}

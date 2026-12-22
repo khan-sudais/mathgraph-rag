@@ -1,0 +1,51 @@
+{
+  "configurations": [
+    {
+      "id": "baseline",
+      "mode": "checked",
+      "k": 2,
+      "budget": 3,
+      "runs": [
+        {
+          "query_id": "A",
+          "returned_ids": [
+            "y"
+          ],
+          "recommended_ids": []
+        },
+        {
+          "query_id": "B",
+          "returned_ids": [
+            "y"
+          ],
+          "recommended_ids": []
+        }
+      ]
+    },
+    {
+      "id": "graph",
+      "mode": "checked",
+      "k": 2,
+      "budget": 3,
+      "runs": [
+        {
+          "query_id": "A",
+          "returned_ids": [
+            "x",
+            "y"
+          ],
+          "recommended_ids": [
+            "x"
+          ]
+        },
+        {
+          "query_id": "B",
+          "returned_ids": [
+            "y"
+          ],
+          "recommended_ids": []
+        }
+      ]
+    }
+  ]
+}

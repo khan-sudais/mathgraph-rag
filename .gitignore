@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+# New experiment outputs stay local; historical fixtures live in archive/results/
+results/*
+!results/.gitkeep
+# MathDB API answers stay on the machine that fetched them (see pilot/README.md)
+pilot/mathdb_cache/

@@ -1,0 +1,24 @@
+{"facts": {"equal_positive_weights": true, "finite_directed_graph": true, "is_dag": false}, "query_id": "Q01"}
+{"facts": {"all_weights_nonnegative": true, "equal_positive_weights": false, "finite_directed_graph": true, "is_dag": false}, "query_id": "Q02"}
+{"facts": {"all_weights_nonnegative": false, "equal_positive_weights": false, "finite_directed_graph": true, "is_dag": false, "no_reachable_negative_cycle": true}, "query_id": "Q03"}
+{"facts": {"all_weights_nonnegative": false, "equal_positive_weights": false, "finite_directed_graph": true, "is_dag": true}, "query_id": "Q04"}
+{"facts": {"finite_directed_graph": true, "is_dag": false}, "query_id": "Q05"}
+{"facts": {"finite_directed_graph": true, "is_dag": true}, "query_id": "Q06"}
+{"facts": {"finite_directed_graph": true, "valid_source_vertex": true}, "query_id": "Q07"}
+{"facts": {"finite_undirected_graph": true, "valid_source_vertex": true}, "query_id": "Q08"}
+{"facts": {"finite_directed_graph": true}, "query_id": "Q09"}
+{"facts": {"finite_directed_graph": true, "is_dag": true}, "query_id": "Q10"}
+{"facts": {"finite_directed_graph": true, "is_dag": false}, "query_id": "Q11"}
+{"facts": {"finite_directed_graph": true}, "query_id": "Q12"}
+{"facts": {"finite_directed_graph": true}, "query_id": "Q13"}
+{"facts": {"finite_undirected_graph": true}, "query_id": "Q14"}
+{"facts": {"finite_undirected_graph": true}, "query_id": "Q15"}
+{"facts": {"finite_directed_graph": true}, "query_id": "Q16"}
+{"facts": {"all_weights_nonnegative": false, "finite_undirected_graph": true, "is_connected": true, "nonempty_graph": true, "real_edge_weights": true}, "query_id": "Q17"}
+{"facts": {"finite_undirected_graph": true, "is_connected": false, "nonempty_graph": true, "real_edge_weights": true}, "query_id": "Q18"}
+{"facts": {"finite_undirected_graph": true, "nonempty_graph": true, "real_edge_weights": true}, "query_id": "Q19"}
+{"facts": {"all_weights_nonnegative": false, "finite_directed_graph": true, "no_negative_cycle": true, "real_edge_weights": true}, "query_id": "Q20"}
+{"facts": {"finite_directed_graph": true, "no_negative_cycle": false, "real_edge_weights": true}, "query_id": "Q21"}
+{"facts": {"finite_directed_graph": true, "no_reachable_negative_cycle": true, "real_edge_weights": true}, "query_id": "Q22"}
+{"facts": {"finite_directed_graph": true}, "query_id": "Q23"}
+{"facts": {"finite_undirected_graph": true}, "query_id": "Q24"}

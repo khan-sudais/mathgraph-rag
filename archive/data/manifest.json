@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.2-subset",
+  "corpus_version": "0.2.0",
+  "created_on": "2026-12-14",
+  "provenance": "Independently drafted local graph-algorithm records; no MathDB bulk data; all queries development only",
+  "hashes": {
+    "queries.jsonl": "f8e70f5d5b2d8a2c249f9b608875a1da07ee43565fe686a4af4f510a0dc6de6b",
+    "sources.jsonl": "cd0add586831939771bf2449936e9fa385ce069d28e1f71dbf386cf4e9944ba3",
+    "statements.jsonl": "7d3f1071677e408486c7f0fa65a7637861bda7e14eac2b422a1da7304c3025d6",
+    "retrieval_queries.jsonl": "169b2f71d52452f424d63f40226b4a2bf328f8b3c46671923e57b85351e7cfc7",
+    "edges.jsonl": "83d966dc9ef403585a1559b3db9c1a2ee408d24d8f4cfa195029088639ba761d",
+    "query_facts.jsonl": "2f4f139c9df317bbb06fa2cdf831b8cd133742f89239b1654143ced091aec15f"
+  },
+  "retrieval_query_version": "0.3.0",
+  "graph_version": "0.4.0",
+  "condition_query_version": "0.5.0"
+}

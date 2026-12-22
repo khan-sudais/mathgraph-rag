@@ -1,0 +1,53 @@
+{
+  "status": "author-designed contrastive query pairs for development; not a benchmark",
+  "pairs": [
+    [
+      "DEV98-01",
+      "DEV98-02"
+    ],
+    [
+      "DEV98-03",
+      "DEV98-04"
+    ],
+    [
+      "DEV98-05",
+      "DEV98-06"
+    ],
+    [
+      "DEV98-07",
+      "DEV98-08"
+    ],
+    [
+      "DEV98-09",
+      "DEV98-10"
+    ],
+    [
+      "DEV98-11",
+      "DEV98-12"
+    ],
+    [
+      "DEV98-13",
+      "DEV98-14"
+    ],
+    [
+      "DEV98-15",
+      "DEV98-16"
+    ],
+    [
+      "DEV98-17",
+      "DEV98-18"
+    ],
+    [
+      "DEV98-19",
+      "DEV98-20"
+    ],
+    [
+      "DEV98-21",
+      "DEV98-22"
+    ],
+    [
+      "DEV98-23",
+      "DEV98-24"
+    ]
+  ]
+}

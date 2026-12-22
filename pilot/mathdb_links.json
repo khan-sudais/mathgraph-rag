@@ -1,0 +1,65 @@
+{
+  "description": "MathDB entries for the pilot theorems, found with pilot/mathdb_lookup.py (Data API title search and entry fetch, 21 Dec 2026). Kept apart from items.json, whose SHA-256 is recorded in every model reply. Only entry numbers and titles are stored here; statements are not copied, because the theorem entries are taken from Wikipedia (CC BY-SA) and MathDB asks users to keep source attribution.",
+  "match_values": {
+    "exact": "an entry for the same theorem",
+    "related": "an entry that contains or generalizes the pilot theorem",
+    "not found": "no entry whose title contains the queries tried"
+  },
+  "statement_values": {
+    "complete": "the entry's statement field gives the hypotheses and the conclusion",
+    "informal": "the theorem is described in words; some hypotheses are implicit",
+    "partial": "the statement omits one hypothesis",
+    "cut short": "the theorem itself, or its conclusion, is missing from the statement field"
+  },
+  "theorems": {
+    "FLT": {"number": 408240, "title": "Fermat's little theorem", "match": "exact", "statement": "complete"},
+    "EIS": {"number": null, "match": "not found", "queries": ["Eisenstein's criterion", "Eisenstein\u2019s criterion", "Eisenstein (first page)"]},
+    "CAU": {"number": 408486, "title": "Cauchy's theorem (group theory)", "match": "exact", "statement": "complete"},
+    "INV": {"number": 409521, "title": "Invertible matrix", "match": "related", "statement": "complete",
+            "note": "A definition entry; its list of equivalent conditions includes 'over a commutative ring, invertible if and only if the determinant is a unit'."},
+    "FTA": {"number": 407607, "title": "Fundamental theorem of algebra", "match": "exact", "statement": "complete"},
+    "SPEC": {"number": null, "match": "not found", "queries": ["spectral theorem"],
+             "note": "Only 'Freudenthal spectral theorem' and an open problem matched."},
+    "CLEB": {"number": null, "match": "not found", "queries": ["cubic surface", "Clebsch"],
+             "note": "19 entries on cubic surfaces, all conjectures or open problems."},
+    "IVT": {"number": 407630, "title": "Intermediate value theorem", "match": "exact", "statement": "complete"},
+    "ROLLE": {"number": 407637, "title": "Rolle's theorem", "match": "exact", "statement": "complete"},
+    "BAN": {"number": 407310, "title": "Banach fixed-point theorem", "match": "exact", "statement": "cut short",
+            "note": "The statement field gives only the definition of a contraction mapping. The theorem, including the completeness hypothesis that the pilot item varies, is missing."},
+    "BRO": {"number": 407315, "title": "Brouwer fixed-point theorem", "match": "exact", "statement": "complete"},
+    "PIC": {"number": 406924, "title": "Picard\u2013Lindel\u00f6f theorem", "match": "exact", "statement": "complete"},
+    "DCT": {"number": 407212, "title": "Dominated convergence theorem", "match": "exact", "statement": "cut short",
+            "note": "The statement field ends after the domination hypothesis; the conclusion is missing."},
+    "FUB": {"number": 407625, "title": "Fubini's theorem", "match": "exact", "statement": "complete"},
+    "ALT": {"number": null, "match": "not found", "queries": ["alternating series", "Leibniz"],
+            "note": "Only an Erd\u0151s problem on a particular alternating series matched."},
+    "LHOP": {"number": 407633, "title": "L'H\u00f4pital's rule", "match": "exact", "statement": "partial",
+             "note": "States the 0/0 or \u221e/\u221e condition and g' \u2260 0, but not that f and g are differentiable near c."},
+    "SLLN": {"number": 407244, "title": "Law of large numbers", "match": "related", "statement": "informal",
+             "note": "One entry for the law of large numbers; the weak and strong laws are not separated, and the finite-mean hypothesis appears only as 'if it exists'."},
+    "HB": {"number": 407912, "title": "Heine\u2013Borel theorem", "match": "exact", "statement": "cut short",
+           "note": "The statement field reads only 'The unit interval I = [0, 1] is compact.'"},
+    "DIJ": {"number": null, "match": "not found", "queries": ["Dijkstra", "shortest path"],
+            "note": "Only open problems matched (for example, instance-optimality of bidirectional Dijkstra)."},
+    "KON": {"number": 408014, "title": "K\u0151nig's theorem (graph theory)", "match": "exact", "statement": "informal",
+            "note": "Describes the equivalence of maximum matching and minimum vertex cover in bipartite graphs in words."}
+  },
+  "research_level": {
+    "description": "Entries close to the pilot's research item (rationality over a non-closed field), for the next round of items.",
+    "entries": [
+      {"number": 408102, "title": "L\u00fcroth's theorem", "statement": "complete",
+       "use": "Holds for one variable: every field between K and K(x) is K(f). Fails for three: the function field of a smooth cubic threefold over \u2102 lies in \u2102(x, y, z), since the threefold is unirational, but is not purely transcendental (Clemens\u2013Griffiths, 1972)."},
+      {"number": 407072, "title": "Castelnuovo's contraction theorem", "statement": "complete",
+       "use": "The hypothesis is a (\u22121)-curve; a smooth rational curve of self-intersection \u22122 cannot be contracted to a smooth point."},
+      {"number": 407071, "title": "Castelnuovo\u2013de Franchis theorem", "statement": "complete"},
+      {"number": 398508, "title": "Integral Tate conjecture for cubic fourfolds over finite fields", "statement": "complete",
+       "use": "Solved (Charles and Pirutka, 2015) with an explicit hypothesis: characteristic at least 5."},
+      {"number": 396782, "title": "Manin obstruction for torsors under semi-abelian varieties", "statement": "complete",
+       "use": "Solved (Harari and Szamuely, 2008) under an explicit assumption: the Tate\u2013Shafarevich group of the abelian quotient is finite."}
+    ]
+  },
+  "observations": [
+    "Most search results were conjectures or open problems: 33 of the 473 results of the first search were theorem entries.",
+    "The theorem entries come from Wikipedia. Of the 13 pilot theorems with an exact entry, 8 statements are complete, 2 are informal or omit a hypothesis, and 3 are cut short (Banach, Heine\u2013Borel, dominated convergence)."
+  ]
+}

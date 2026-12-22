@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "status": "draft_pending_human_review",
+  "semantics": "All predicates refer to the same declared object, source, family or system within one fact set. Null means unknown. Not a theorem prover. Only explicit unary implications and exclusions; contraposition is permitted, converse is not.",
+  "predicates": {
+    "finite_directed_graph": "The declared object is a finite directed graph.",
+    "finite_undirected_graph": "The declared object is a finite undirected graph.",
+    "all_weights_nonnegative": "Every edge weight of the same graph is a nonnegative real number.",
+    "equal_positive_weights": "Every edge has the same strictly positive real weight.",
+    "is_dag": "The graph is finite, directed, and has no directed cycle.",
+    "no_reachable_negative_cycle": "No negative-weight cycle is reachable from the designated source.",
+    "no_negative_cycle": "There is no negative-weight cycle anywhere in the same graph.",
+    "valid_source_vertex": "The designated source is a vertex of the graph.",
+    "real_edge_weights": "Every edge weight is real.",
+    "nonempty_graph": "The graph has at least one vertex.",
+    "is_connected": "The graph is connected in the sense required by the undirected theorem.",
+    "simple_graph": "The graph has no loops or parallel edges.",
+    "undirected_acyclic": "The undirected graph contains no cycles.",
+    "planar_graph": "The graph admits a crossing-free plane embedding.",
+    "at_least_three_vertices": "The graph has at least three vertices.",
+    "bipartite_graph": "Its vertex set admits a bipartition with every edge between the two classes.",
+    "plane_embedding_given": "A valid crossing-free embedding of the same graph is supplied.",
+    "bipartition_given": "A valid bipartition of the same graph is supplied.",
+    "base_modulus_coprime": "The integer base and modulus have greatest common divisor one.",
+    "finite_function_domain_larger": "A function between finite sets has strictly larger domain cardinality than codomain cardinality.",
+    "finite_set_family": "A finite family of finite sets is supplied.",
+    "integer_base": "The base is an integer.",
+    "integer_congruence_system": "A finite nonempty system of integer congruences with integer moduli greater than one is supplied.",
+    "integer_pair_not_both_zero": "Two integers are supplied and at least one is nonzero.",
+    "integer_rhs": "The right-hand side of the integer equation is an integer.",
+    "interior_n_k_selection": "Integers n,k satisfy 0 < k < n.",
+    "modulus_gt_one": "The modulus is an integer strictly greater than one.",
+    "nonnegative_sum_parameters": "Integers n,k satisfy n >= 0 and k >= 1.",
+    "pairwise_coprime_moduli": "Every pair of distinct moduli in the given family is coprime.",
+    "positive_finite_set_sizes": "Domain and codomain sizes are positive integers.",
+    "positive_integer_pair": "Both supplied integers are strictly positive.",
+    "positive_sum_parameters": "Integers n,k satisfy n >= k >= 1.",
+    "prime_modulus": "The integer modulus is prime.",
+    "valid_n_k_selection": "Integers n,k satisfy 0 <= k <= n.",
+    "real_matrix_vector_dimensions_match": "A is a finite real m-by-n matrix and b is a real m-vector; Ax=b need not be consistent.",
+    "euclidean_subspace_vector": "A vector and a subspace of the same finite-dimensional real Euclidean space are supplied.",
+    "event_finite_positive_partition": "An event and a finite exhaustive disjoint partition with strictly positive cell probabilities are supplied.",
+    "event_pair": "Two events on the same probability space are supplied.",
+    "finite_event_family": "A finite family of events on the same probability space is supplied.",
+    "finite_integrable_rv_family": "A finite family of real integrable random variables on the same probability space is supplied.",
+    "finite_second_moment_rv_family": "A finite family of real random variables with finite second moments is supplied.",
+    "full_column_rank": "The specified matrix has linearly independent columns.",
+    "iid_bernoulli_trials_interior_p": "A positive finite number of mutually independent identically distributed Bernoulli trials with common 0 < p < 1 is supplied.",
+    "mutually_independent_rv_family": "The specified random-variable family is mutually independent (not merely pairwise independent).",
+    "n_distinct_real_eigenvalues": "The specified order-n real square matrix has n distinct real eigenvalues.",
+    "nonnegative_integer_exponent": "The exponent is a nonnegative integer.",
+    "nonnegative_integrable_rv": "A nonnegative real integrable random variable is supplied.",
+    "orthogonal_basis_given": "A valid orthogonal basis of the specified subspace is supplied.",
+    "particular_solution_given": "A vector satisfying the specified Ax=b system is supplied.",
+    "positive_conditioning_probability": "The conditioning event has strictly positive probability.",
+    "positive_target_probability": "The event being conditioned on in the reversed conditional probability has strictly positive probability.",
+    "positive_threshold": "The real threshold is strictly positive.",
+    "real_matrix": "A finite matrix with real entries is supplied.",
+    "real_rv_finite_second_moment": "A real random variable with finite second moment is supplied.",
+    "real_square_matrix": "A finite real square matrix is supplied.",
+    "valid_real_diagonalization": "A supplied valid real diagonalization A=PDP^-1 has invertible P and real diagonal D."
+  },
+  "implications": [
+    {
+      "premise": "equal_positive_weights",
+      "conclusion": "all_weights_nonnegative",
+      "reason": "Positive weights are nonnegative."
+    },
+    {
+      "premise": "all_weights_nonnegative",
+      "conclusion": "no_reachable_negative_cycle",
+      "reason": "Nonnegative weights preclude reachable negative cycles."
+    },
+    {
+      "premise": "is_dag",
+      "conclusion": "no_reachable_negative_cycle",
+      "reason": "A directed acyclic graph has no reachable cycle."
+    },
+    {
+      "premise": "is_dag",
+      "conclusion": "finite_directed_graph",
+      "reason": "A DAG is by definition a finite directed graph in this corpus."
+    },
+    {
+      "premise": "is_dag",
+      "conclusion": "no_negative_cycle",
+      "reason": "A DAG has no directed cycle."
+    },
+    {
+      "premise": "all_weights_nonnegative",
+      "conclusion": "no_negative_cycle",
+      "reason": "Nonnegative weights preclude negative cycles."
+    },
+    {
+      "premise": "no_negative_cycle",
+      "conclusion": "no_reachable_negative_cycle",
+      "reason": "Absence of any negative cycle implies absence of a reachable negative cycle."
+    },
+    {
+      "premise": "valid_source_vertex",
+      "conclusion": "nonempty_graph",
+      "reason": "A valid source witnesses a nonempty graph."
+    },
+    {
+      "premise": "interior_n_k_selection",
+      "conclusion": "valid_n_k_selection",
+      "reason": "0 < k < n implies 0 <= k <= n."
+    },
+    {
+      "premise": "positive_sum_parameters",
+      "conclusion": "nonnegative_sum_parameters",
+      "reason": "n >= k >= 1 implies n >= 0, k >= 1."
+    },
+    {
+      "premise": "positive_integer_pair",
+      "conclusion": "integer_pair_not_both_zero",
+      "reason": "Both positive implies not both zero."
+    },
+    {
+      "premise": "real_square_matrix",
+      "conclusion": "real_matrix",
+      "reason": "Square real matrix is a real matrix."
+    },
+    {
+      "premise": "real_matrix_vector_dimensions_match",
+      "conclusion": "real_matrix",
+      "reason": "Dimension-compatible real system contains a real matrix."
+    },
+    {
+      "premise": "iid_bernoulli_trials_interior_p",
+      "conclusion": "mutually_independent_rv_family",
+      "reason": "IID includes mutual independence of the same trial family."
+    },
+    {
+      "premise": "iid_bernoulli_trials_interior_p",
+      "conclusion": "finite_second_moment_rv_family",
+      "reason": "Finite family of Bernoulli trials has finite second moments."
+    },
+    {
+      "premise": "finite_second_moment_rv_family",
+      "conclusion": "finite_integrable_rv_family",
+      "reason": "Finite second moment implies integrability by Cauchy-Schwarz."
+    },
+    {
+      "premise": "prime_modulus",
+      "conclusion": "modulus_gt_one",
+      "reason": "A prime integer is at least two."
+    },
+    {
+      "premise": "bipartition_given",
+      "conclusion": "bipartite_graph",
+      "reason": "A valid bipartition witnesses bipartiteness."
+    },
+    {
+      "premise": "plane_embedding_given",
+      "conclusion": "planar_graph",
+      "reason": "A valid plane embedding witnesses planarity."
+    },
+    {
+      "premise": "at_least_three_vertices",
+      "conclusion": "nonempty_graph",
+      "reason": "At least three vertices implies at least one."
+    },
+    {
+      "premise": "equal_positive_weights",
+      "conclusion": "real_edge_weights",
+      "reason": "Positive weights are real."
+    },
+    {
+      "premise": "all_weights_nonnegative",
+      "conclusion": "real_edge_weights",
+      "reason": "Nonnegative weights are real under the declared convention."
+    },
+    {
+      "premise": "valid_real_diagonalization",
+      "conclusion": "real_square_matrix",
+      "reason": "A valid real diagonalization describes a real square matrix."
+    },
+    {
+      "premise": "n_distinct_real_eigenvalues",
+      "conclusion": "real_square_matrix",
+      "reason": "Registry definition explicitly concerns an order-n real square matrix."
+    }
+  ],
+  "mutual_exclusions": [
+    [
+      "finite_directed_graph",
+      "finite_undirected_graph"
+    ]
+  ],
+  "retired_predicates": {
+    "compatible_real_linear_system": "Ambiguous; user must explicitly restate the dimension-matching condition; no automatic input alias."
+  }
+}
